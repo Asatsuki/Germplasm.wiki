@@ -1,6 +1,8 @@
 # Sample Sorter(サンプルソーター)
-## 概要
+
 ![](images/sample_sorter.png)
+
+## 概要
 
 Seed Sample(種子サンプル)、Genome Sample(ゲノムサンプル)などを仕分けることができる機械です。稼働にはエネルギーを必要としません。
 
