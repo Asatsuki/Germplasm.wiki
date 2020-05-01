@@ -1,5 +1,15 @@
 # Germplasm
 <details>
+<summary>アイテム</summary>
+<div>
+
+* [Seed Collector（採種器）](Seed-Collector)
+* [Reagent Bottle（メディウム瓶）](Reagent=Bottle)
+* [Locus Filter（遺伝子座フィルター）](Locus-Filter)
+
+</div>
+</details>
+<details>
 <summary>装置・機械</summary>
 <div>
 
