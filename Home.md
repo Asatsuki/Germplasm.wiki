@@ -1,4 +1,6 @@
 # Germplasm
+![](images/screenshot.png)
+
 Germplasmは、Minecraftに農業に特化した遺伝学の要素を追加するMODです。
 
 ゲノム及び遺伝子をもつSeed Sample(種子サンプル)を手に入れ、耕地に植えることで栽培・交配を行って、早く育つ、有用な収穫物を得られるなどのより良い形質を持つ品種を作り出すことができます。
