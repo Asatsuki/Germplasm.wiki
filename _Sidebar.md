@@ -5,9 +5,9 @@
 * [作物について](Crops)
 
 #### チュートリアル
-* [① - 収穫・交配](Tutorial-1-Agriculture)
-* [② - 資源抽出・クローン](Tutorial-2-Biotechnology)
-* [③ - 遺伝子組み換え](Tutorial-3-Genetics)
+* [① - 収穫・交配](Tutorial-1-(Agriculture))
+* [② - 資源抽出・クローン](Tutorial-2-(Biotechnology))
+* [③ - 遺伝子組み換え](Tutorial-3-(Genetics))
 
 #### アイテム
 
