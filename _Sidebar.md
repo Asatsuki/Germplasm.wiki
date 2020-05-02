@@ -1,6 +1,6 @@
 # Germplasm
 [Home](Home)
-## システム
+#### システム
 * [遺伝学について](About-Genetics)
 * [作物について](Crops)
 
