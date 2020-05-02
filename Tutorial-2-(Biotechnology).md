@@ -17,6 +17,8 @@
 1. Callus（カルス）とAuxin Suppremented Medium（オーキシン添加培地）をIncubator（恒温機）に入れると、培地を消費してCallus（カルス）が2個に増えます。必要な数まで増殖させましょう。
 1. Callus（カルス）とSolid Medium（固体培地）をIncubator（恒温機）に入れると、Callus（カルス）がSeed Sample（種子サンプル）に戻ります。この種子は元と同じゲノムを持っているので、カルスの状態で増殖させた分だけ種子が増えます。
 
+![](images/cloning.png)
+
 ## バイオプラスチックを作る
 Bioplastic（バイオプラスチック）は、このMODの終盤の要素に必要不可欠な素材です。
 1. [Bioreactor（バイオリアクター）](Bioreactor)を用意し、設置してエネルギーを供給しておきます。
