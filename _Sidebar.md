@@ -1,11 +1,20 @@
 # Germplasm
+[Home](Home)
+## システム
+* [遺伝学について](About-Genetics)
+* [作物について](Crops)
+
 <details>
 <summary>アイテム</summary>
 <div>
 
+* [Seed Sample（種子サンプル）](Seed-Sample)
 * [Seed Collector（採種器）](Seed-Collector)
-* [Reagent Bottle（メディウム瓶）](Reagent=Bottle)
+* [Reagent Bottle（メディウム瓶）](Reagent-Bottle)
 * [Locus Filter（遺伝子座フィルター）](Locus-Filter)
+* [Machine Casing（マシン筐体）](Machine-Casing)
+* [Unit（ユニット）](Units)
+* [液体類](Fluids)
 
 </div>
 </details>
