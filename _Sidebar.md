@@ -34,7 +34,7 @@
 * [Seed Collector（採種器）](Seed-Collector)
 * [Reagent Bottle（メディウム瓶）](Reagent-Bottle)
 * [Locus Filter（遺伝子座フィルター）](Locus-Filter)
-* [Machine Casing（マシン筐体）](Machine-Casing)
+* [Machine Casing（マシン筐体）](Casings)
 * [Unit（ユニット）](Units)
 * [液体類](Fluids)
 
