@@ -1,5 +1,4 @@
-# Germplasm
-[Home](Home)
+# [Germplasm](Home)
 
 #### システム
 * [遺伝学について](About-Genetics)
