@@ -4,20 +4,8 @@
 * [遺伝学について](About-Genetics)
 * [作物について](Crops)
 
-<details>
-<summary>アイテム</summary>
-<div>
+#### アイテム
 
-* [Seed Sample（種子サンプル）](Seed-Sample)
-* [Seed Collector（採種器）](Seed-Collector)
-* [Reagent Bottle（メディウム瓶）](Reagent-Bottle)
-* [Locus Filter（遺伝子座フィルター）](Locus-Filter)
-* [Machine Casing（マシン筐体）](Machine-Casing)
-* [Unit（ユニット）](Units)
-* [液体類](Fluids)
-
-</div>
-</details>
 <details>
 <summary>装置・機械</summary>
 <div>
@@ -34,6 +22,21 @@
 * [Electroporator（エレクトロポレーター）](Electroporator)
 * [Solid Fuel Generator（固体燃料発電機）](Solid-Fuel-Generator)
 * [Ethanol Fuel Cell（エタノール燃料電池）](Ethanol-Fuel-Cell)
+
+</div>
+</details>
+
+<details>
+<summary>ツール・素材</summary>
+<div>
+
+* [Seed Sample（種子サンプル）](Seed-Sample)
+* [Seed Collector（採種器）](Seed-Collector)
+* [Reagent Bottle（メディウム瓶）](Reagent-Bottle)
+* [Locus Filter（遺伝子座フィルター）](Locus-Filter)
+* [Machine Casing（マシン筐体）](Machine-Casing)
+* [Unit（ユニット）](Units)
+* [液体類](Fluids)
 
 </div>
 </details>
