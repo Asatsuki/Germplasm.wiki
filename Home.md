@@ -9,6 +9,13 @@ Germplasmは、Minecraftに農業に特化した遺伝学の要素を追加す�
 
 高度な素材を用いることで、遺伝子をより自由に編集する遺伝子組み換え技術を手に入れることもできます。
 
+
+### [最新版ダウンロード](https://github.com/Asatsuki/Germplasm/releases/latest)
+
+#### [過去バージョン等](https://github.com/Asatsuki/Germplasm/releases)
+
+#### [Minecraft Japan Forum ページ](https://forum.civa.jp/viewtopic.php?f=3&t=430)
+
 ## 前提MOD
 Minecraft Forge 1.12.2 - 14.23.5.2847+
 ## 導入推奨MOD
