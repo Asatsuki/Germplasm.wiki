@@ -12,7 +12,7 @@
 #### アイテム
 
 <details>
-<summary>装置・機械</summary>
+<summary>[装置・機械](Machines)</summary>
 <div>
 
 * [Thresher（脱穀機）](Thresher)
