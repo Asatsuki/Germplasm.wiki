@@ -14,7 +14,7 @@ Germplasmは、Minecraftに農業に特化した遺伝学の要素を追加す�
 
 #### [過去バージョン・更新履歴](https://github.com/Asatsuki/Germplasm/releases)
 
-#### [Minecraft Japan Forum ページ](https://forum.civa.jp/viewtopic.php?f=3&t=430)
+#### [Minecraft Japan Forum トピック](https://forum.civa.jp/viewtopic.php?f=3&t=430)
 
 ## 前提MOD
 Minecraft Forge 1.12.2 - 14.23.5.2847+
