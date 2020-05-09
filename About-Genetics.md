@@ -18,9 +18,16 @@ Geneは種類ごとに異なるTrait（形質）を持っており、これが�
 
 GeneにはDominant（優性、顕性）のものとResessive（劣性、潜性）のものがあります。DominantなGeneは単独でも影響を与えますが、ResessiveなGeneはChromosome Pairのもつ両方のChromosomeに含まれて初めて影響を発揮します。
 
-## 遺伝について
+## 交配・遺伝について
 遺伝は、2つの「親」となるゲノムから「子」となるゲノムが作り出される過程です。作物から[Seed Collector（採種器）](Seed-Collector)で種を取り出すときに起きます。
 
 作物から取り出したSeed Sample（種子サンプル）のゲノムは、母親が右クリックした作物のゲノム、父親が右クリックした作物の隣にある作物のゲノムになります。ただし、隣に作物がなかった場合は、父親も母親と同じ右クリックした作物になります（自家受粉）。
 
 子のChromosome Pairは、母親の同じ番号のChromosome Pairからどちらかと、父親の同じ番号のChromosome Pairからどちらかを1つずつ持ちます。
+
+## 世代について
+ゲノムはGeneraton（世代）という数字を持ちます。
+
+[Seed Sample（種子サンプル）](Seed-Sample)等のツールチップに書いてある「Generation X（第X世代）」のXの数字が世代です。
+
+交配を行ったとき、母親の世代に1を足した値になります。

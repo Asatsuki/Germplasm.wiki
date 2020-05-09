@@ -36,9 +36,14 @@
 <div>
 
 * [Seed Sample（種子サンプル）](Seed-Sample)
+* [Callus（カルス）](Callus)
+* [Genome Sample（ゲノムサンプル）](Genome-Sample)
+* [Gene Sample（遺伝子サンプル）](Gene-Sample)
 * [Seed Collector（採種器）](Seed-Collector)
 * [Reagent Bottle（メディウム瓶）](Reagent-Bottle)
 * [Locus Filter（遺伝子座フィルター）](Locus-Filter)
+* [Solid Medium（固体培地）](Solid-Medium)
+* [Auxin Supplemented Medium（オーキシン添加培地）](Auxin-Supplemented-Medium)
 * [Machine Casing（マシン筐体）](Casings)
 * [Unit（ユニット）](Units)
 * [液体類](Fluids)
