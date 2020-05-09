@@ -12,7 +12,7 @@ Germplasmは、Minecraftに農業に特化した遺伝学の要素を追加す�
 
 ### [最新版ダウンロード](https://github.com/Asatsuki/Germplasm/releases/latest)
 
-#### [過去バージョン等](https://github.com/Asatsuki/Germplasm/releases)
+#### [過去バージョン・更新履歴](https://github.com/Asatsuki/Germplasm/releases)
 
 #### [Minecraft Japan Forum ページ](https://forum.civa.jp/viewtopic.php?f=3&t=430)
 
