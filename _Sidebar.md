@@ -3,6 +3,7 @@
 #### システム
 * [遺伝学について](About-Genetics)
 * [作物について](Crops)
+* [装置・機械について](Machines)
 
 #### チュートリアル
 * [① - 収穫・交配](Tutorial-1-(Agriculture))
@@ -12,7 +13,7 @@
 #### アイテム
 
 <details>
-<summary>[装置・機械](Machines)</summary>
+<summary>装置・機械</summary>
 <div>
 
 * [Thresher（脱穀機）](Thresher)
